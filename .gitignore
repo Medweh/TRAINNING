@@ -1,0 +1,18 @@
+# Variables d'environnement
+.env
+.env.*
+
+# Configuration locale Supabase
+supabase/.temp/
+supabase/.branches/
+
+# Fichiers contenant les données des étudiants
+supabase/insertion.sql
+supabase/insertion_multiple.sql
+supabase/exercice.sql
+
+# Dépendances
+node_modules/
+
+# Fichiers générés
+dist/

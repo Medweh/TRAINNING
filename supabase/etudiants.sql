@@ -1,0 +1,9 @@
+CREATE TABLE etudiants (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    nom TEXT NOT NULL,
+    prenom TEXT NOT NULL,
+    filiere TEXT NOT NULL, 
+    groupe TEXT NOT NULL,
+    note NUMERIC(4,2) CHECK (note >= 0 AND note <= 20)
+    );
+ ALTER TABLE etudiants ENABLE ROW LEVEL SECURITY;

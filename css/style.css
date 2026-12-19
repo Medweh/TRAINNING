@@ -1,0 +1,68 @@
+/* Style général de la page */
+
+body {
+    background-color: #F1F5F9;
+    color: #0F172A;
+    font-family: Arial, sans-serif;
+}
+ 
+/* Bouton principal */
+
+.btn-primary {
+    background-color: #4F46E5;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+    transition: all 0.3s ease;
+}
+/* Effet au survol de la souris */
+
+.btn-primary:hover {
+    background-color: #4338CA;
+    transform: translateY(-3px);
+}
+
+/* Carte principale */
+
+.card {
+    background-color: white;
+    padding: 40px;
+    margin: 50px auto;
+    max-width: 600px;
+    border: 1px solid #E2E8F0;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* En-tête du tableau de bord */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Titre principal */
+
+.header-text h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+    color: #0F172A;
+}
+
+/* Sous-titre */
+
+.header-text p {
+    font-size: 15px;
+    color: #64748B;
+    margin: 8px 0 0 0;
+}
+ 
